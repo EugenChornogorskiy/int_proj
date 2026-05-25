@@ -1,0 +1,9 @@
+torch
+torchaudio
+transformers
+datasets
+librosa
+pandas
+soundfile
+sentencepiece
+accelerate
